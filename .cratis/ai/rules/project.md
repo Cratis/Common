@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Common — project context
 
 Shared configuration for all repositories in the Cratis organization — the
